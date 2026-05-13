@@ -3,3 +3,9 @@ __pycache__/
 .coverage
 htmlcov/
 *.pyc
+
+# Ambientes Virtuais
+venv/
+.venv/
+env/
+.env/

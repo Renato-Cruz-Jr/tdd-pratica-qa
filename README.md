@@ -3,7 +3,8 @@
 **Disciplina:** QA — Garantia de Qualidade de Software  
 **Curso:** DSM 6º Semestre  
 **Linguagem:** Python + pytest  
-**Data:** 12/05/2026
+**Data:** 12/05/2026  
+**Repositório GItHub:** [Renato-Cruz-Jr/tdd-pratica-qa](https://github.com/Renato-Cruz-Jr/tdd-pratica-qa)
 
 ---
 
@@ -13,6 +14,28 @@
 
 - Python 3.13+
 - pip
+- Git
+
+### Download e Configuração Local (Setup)
+
+1. Clone o repositório para a sua máquina:
+   ```bash
+   git clone https://github.com/Renato-Cruz-Jr/tdd-pratica-qa.git
+   ```
+2. Acesse a pasta do projeto:
+   ```bash
+   cd tdd-pratica-qa
+   ```
+3. (Opcional, mas recomendado) Crie e ative um ambiente virtual:
+   ```bash
+   python -m venv .venv
+   
+   # Para ativar no Windows:
+   .venv\Scripts\activate
+   
+   # Para ativar no Linux/Mac:
+   source .venv/bin/activate
+   ```
 
 ### Instalação das dependências
 
